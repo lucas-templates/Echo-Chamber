@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echo Chamber (Reboot)</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  </head>
+  <body>
+    <div class="top-bar text-center py-2">
+      The only algorithm designed to break your filter bubble.
+    </div>
+
+    <header class="hero container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-5 text-center">
+          <div class="question-mark-art mx-auto">
+            <svg
+              viewBox="0 0 200 300"
+              role="img"
+              aria-label="Multicolored question mark"
+            >
+              <g
+                fill="none"
+                stroke-linecap="round"
+                stroke-width="10"
+                stroke-opacity="0.8"
+              >
+                <path
+                  d="M60 80 Q60 20 120 20 Q180 20 180 80 Q180 120 140 140 Q100 160 100 200"
+                  stroke="#FF9800"
+                />
+                <path
+                  d="M55 90 Q55 10 125 10 Q195 10 195 90 Q195 130 150 155 Q105 180 105 210"
+                  stroke="#9C27B0"
+                />
+                <path
+                  d="M70 85 Q70 30 120 30 Q170 30 170 80 Q170 110 140 125 Q110 140 110 190"
+                  stroke="#26C6DA"
+                />
+                <path
+                  d="M50 100 Q50 40 100 40 Q150 40 150 95 Q150 125 120 145 Q90 165 90 205"
+                  stroke="#8BC34A"
+                />
+                <path d="M95 240 Q105 230 115 240 Q105 255 95 240" stroke="#FF9800" />
+                <path d="M90 250 Q110 230 130 250 Q110 270 90 250" stroke="#9C27B0" />
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="col-lg-7 text-center text-lg-start">
+          <p class="eyebrow text-uppercase mb-2">Echo Chamber (Reboot)</p>
+          <h1 class="display-4 fw-semibold">Curiosity Over Certainty</h1>
+          <p class="lead text-muted">
+            Ask harder questions. Hear answers from minds you would have never
+            met. A text-only social platform that routes you beyond your
+            comfort zone.
+          </p>
+          <div class="d-flex flex-column flex-md-row gap-3 mt-4">
+            <a class="btn btn-primary px-4 py-2" href="#feed">See the Feed</a>
+            <a class="btn btn-outline-dark px-4 py-2" href="#features"
+              >How It Works</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="feed" class="live-feed py-5">
+        <div class="container">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <h2 class="fw-semibold mb-3">Live, Anonymized Feed</h2>
+              <p>
+                We sample real community prompts, strip identity markers, and
+                mix in contrasting answers from people with different lived
+                experiences.
+              </p>
+              <div class="feed-meta">
+                <span class="badge me-2">Updated in real-time</span>
+                <span class="badge">Politics filter: OFF</span>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="feed-card p-4" aria-live="polite">
+                <div class="feed-question mb-3">
+                  <span class="badge question-badge">Question</span>
+                  <p id="feed-question" class="mb-0 fw-semibold"></p>
+                </div>
+                <div id="feed-answers" class="feed-answers"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="feature-card h-100 p-4">
+                <h3>Perspective-Forcing Algorithm</h3>
+                <p>
+                  Signals pairs you with thinkers whose backgrounds and biases
+                  differ radically from your own, then curates a spectrum of
+                  answers for every question.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card h-100 p-4">
+                <h3>Anonymized Discourse</h3>
+                <p>
+                  We scrub profiles, avatars, and status symbols so ideas can
+                  stand alone while still preserving accountability through
+                  private audits.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="feature-card h-100 p-4">
+                <h3>Socratic Dialogue Tools</h3>
+                <p>
+                  Structured prompts nudge every interaction toward thoughtful
+                  questions, reflective listening, and evidence-backed answers.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bottom-bar text-center py-3">
+      © 2025 Echo Chamber. Developed by
+      <a
+        href="https://rivertheme.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="fw-semibold text-decoration-underline"
+        >RiverTheme</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
